@@ -1,0 +1,8 @@
+{
+  "name": "hamouda-hide-api",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Consent-based pairing and messaging API for Hamouda Hide",
+  "scripts": {"start": "node server.js"},
+  "engines": {"node": ">=18"}
+}
